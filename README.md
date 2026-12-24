@@ -1,17 +1,8 @@
-# ❄️ SnowDrift
+# 🌦️ SkyDrift
 
-**Let it snow on your desktop.**
+**Any weather you like, on your desktop.** (Formerly SnowDrift.)
 
-SnowDrift covers your Windows desktop in falling snow that piles up, slides, crumbles and gets in your way, until you push it off with your mouse.
-
-## Features
-
-- **Snow that piles up** along the bottom of your screen and settles into natural slopes
-- **Snowy windows:** your front window collects its own layer
-- **Push it away** by sweeping your cursor through it, and watch the clumps tumble down
-- **Shake it loose** by yanking a window sideways
-- **Adjustable snowfall**, from nothing to a flurry
-- **Built-in updates**, one click away
+Pick snow, rain, a thunderstorm, sunshine or autumn leaves. Snow, rain and leaves collect on the ground and on your front window, and you can sweep them away with your mouse.
 
 ## Download
 
@@ -40,6 +31,7 @@ Windows 10 (version 2004 or newer) or Windows 11, 64-bit.
 
 ## Good to know
 
-- Snow covers your main monitor only.
-- Only the front window collects snow, and maximized windows don’t.
+- It covers your main monitor only.
+- The thunderstorm includes lightning flashes. Set intensity to zero to turn them off.
+- The download and program files are still named SnowDrift so that updates keep working.
 - The app connects to GitHub only when you click **Check for updates**.
