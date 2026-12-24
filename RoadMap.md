@@ -1,4 +1,4 @@
 # RoadMap
 
-- [ ] Fix Flickering Snow Bug
-- [ ] Add Weather Update (major)
+- [x] Fix Flickering Snow Bug
+- [x] Add Weather Update (major)
